@@ -1,0 +1,4 @@
+[build]
+  publish = "public"
+  # Only used when Netlify builds from GitHub: set CHAOS_SERVER in Site configuration > Environment variables
+  command = "if [ -n \"$CHAOS_SERVER\" ]; then echo \"window.CHAOS_SERVER='$CHAOS_SERVER';\" > public/config.js; fi"
