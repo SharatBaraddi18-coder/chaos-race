@@ -1,0 +1,20 @@
+#ui{touch-action:pan-y}
+#ui.home{align-items:flex-start;background:linear-gradient(90deg,#0b0630f2,#0b0630b0 42%,#0b063000 68%);padding:0 4vw}
+#ui button,#ui select,#ui input{border-radius:999px;transition:transform .15s,filter .15s,box-shadow .15s;cursor:pointer;flex-shrink:0}
+#ui button:not([disabled]):hover{transform:translateY(-2px);filter:brightness(1.12)}#ui button:active{transform:translateY(3px) scale(.97);box-shadow:none}
+#ui :focus-visible{outline:3px solid #00f5d4;outline-offset:2px}
+.panel{width:min(440px,100%);margin:auto 0;padding:14px 0;display:flex;flex-direction:column;gap:10px;text-align:left;animation:in .4s ease-out}
+.panel h1{font:italic 900 clamp(40px,min(7vw,11vh),82px)/1 'Arial Black',Impact,system-ui;text-transform:uppercase;white-space:nowrap;background:linear-gradient(100deg,#ffd166,#ef476f,#00f5d4,#ffd166) 0/300%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 4px #3a0ca3);animation:shine 6s linear infinite;transform:skew(-6deg);font-size:clamp(30px,min(5.4vw,11vh),66px);padding-right:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1;min-width:0}
+.panel select,.panel input{background:#1d1457;color:#fff;border:2px solid #7b61ff;box-sizing:border-box}
+.panel button{background:#ffffff1f;color:#fff;box-shadow:none;border:2px solid #ffffff40;padding:9px 12px}
+.panel #camp{background:linear-gradient(90deg,#ffd166,#ff8c42);color:#1b0b45;border:0;padding:14px;font-size:18px;box-shadow:0 5px #b5305a}
+.panel #quick,.panel #create,.panel #join{background:linear-gradient(90deg,#ef476f,#9b5de5);border:0}
+.panel small{background:#0006;border-left:5px solid #00f5d4;border-radius:8px;padding:8px 14px;font-size:14px}
+@media(max-height:520px){.panel{gap:6px;padding:6px 0}.panel button,.panel select,.panel input{padding:6px 10px!important;font-size:13px}}
+@keyframes shine{to{background-position:300%}}@keyframes in{from{opacity:0;transform:translateX(-24px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-height:400px){.panel{gap:4px;padding:2px 0;width:min(420px,56vw)}.panel h1{font-size:30px}.panel button,.panel select,.panel input{padding:4px 8px!important}.panel small{padding:3px 10px}}
+/* Laptop/desktop: size the title box to its text. The gradient is only painted inside the box,
+   so letters that overflow the 440px panel (with transparent text colour) were invisible. */
+@media (hover:hover) and (pointer:fine){.panel h1{width:max-content;padding-right:.25em}}
